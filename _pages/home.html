@@ -1,0 +1,190 @@
+---
+layout: null
+permalink: /
+title: Diya Narayanan
+sitemap: true
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Diya Narayanan</title>
+    <meta
+      name="description"
+      content="Diya Narayanan — research on LLM evaluation, interpretability, and causal approaches to out-of-distribution generalisation."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --text: #2a2420;
+        --muted: #6b625b;
+        --link: #a82c1b;
+        --rule: #e8e2dc;
+        --bg: #ffffff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: Newsreader, "EB Garamond", Garamond, "Times New Roman", serif;
+        font-size: 19px;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+      }
+      main {
+        max-width: 640px;
+        margin: 0 auto;
+        padding: 72px 20px 96px;
+      }
+      a {
+        color: var(--link);
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 2px;
+      }
+      a:hover {
+        text-decoration-thickness: 2px;
+      }
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 36px;
+      }
+      h1 {
+        margin: 0;
+        font-size: 2.6em;
+        font-weight: 300;
+        line-height: 1.08;
+        letter-spacing: -0.01em;
+      }
+      .photo {
+        flex: none;
+        width: 128px;
+        height: 128px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      p {
+        margin: 0 0 1em;
+      }
+      .links {
+        margin: 1.6em 0 0;
+        font-size: 0.95em;
+      }
+      .links a + a::before {
+        content: "·";
+        display: inline-block;
+        margin: 0 0.6em;
+        color: var(--muted);
+        text-decoration: none;
+      }
+      h2 {
+        margin: 2.6em 0 1em;
+        font-size: 1.22em;
+        font-weight: 400;
+      }
+      .paper {
+        margin: 0 0 1.6em;
+      }
+      .paper h3 {
+        margin: 0;
+        font-size: 1em;
+        font-weight: 500;
+        line-height: 1.4;
+      }
+      .paper .meta {
+        margin: 0.15em 0 0.3em;
+        color: var(--muted);
+        font-size: 0.9em;
+      }
+      .paper .meta em {
+        font-style: italic;
+      }
+      .paper p {
+        margin: 0;
+        font-size: 0.92em;
+      }
+      @media (max-width: 520px) {
+        body {
+          font-size: 18px;
+        }
+        main {
+          padding-top: 48px;
+        }
+        h1 {
+          font-size: 2.1em;
+        }
+        .photo {
+          width: 96px;
+          height: 96px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Diya Narayanan</h1>
+        <img class="photo" src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Photo of Diya Narayanan" />
+      </header>
+
+      <p>
+        I work on understanding what our measurements of machine learning models actually tell us. My recent research asks when evaluation signals can
+        be trusted: what agreement between LLM judges and human raters really measures, and whether the features found by sparse autoencoders hold up
+        against external, human-assigned labels. I'm particularly interested in LLM evaluation, mechanistic interpretability, and causal approaches to
+        out-of-distribution generalisation.
+      </p>
+
+      <p>
+        I studied at <a href="https://www.bits-pilani.ac.in/">BITS Pilani</a>, where I wrote my M.Sc. thesis on causal learning for out-of-distribution
+        generalisation in spatio-temporal point processes, supervised by Prof. Sebastian Vollmer and Prof. Chandra Shekhar.
+      </p>
+      <!-- TODO: add a sentence on current / previous roles, e.g. "Previously, I was a ___ at <a href='...'>Company</a>." -->
+
+      <p class="links">
+        <!-- TODO: fill in real addresses -->
+        <a href="mailto:TODO_EMAIL">Email</a>
+        <a href="https://www.linkedin.com/in/TODO_LINKEDIN/">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=TODO_SCHOLAR_ID">Google Scholar</a>
+      </p>
+
+      <h2>Selected publications</h2>
+
+      <div class="paper">
+        <h3>Agreement With Humans Is Not a Property of the Judge</h3>
+        <div class="meta">D. Narayanan · 2026</div>
+        <p>
+          The same LLM judge correlates 0.43–0.61 with expert raters and 0.03–0.07 with crowdworkers on identical summaries, so an agreement figure means
+          little without naming the panel it was computed against.
+        </p>
+      </div>
+
+      <div class="paper">
+        <h3>Auditing Sparse Autoencoders Using External Structured Labels</h3>
+        <div class="meta">D. Narayanan · 2026</div>
+        <p>
+          Grounds SAE features in clinical ICD-9 codes assigned by human coders, and finds that predicting a concept and describing it are separate
+          properties of a direction — and that description is what the sparse decomposition supplies.
+        </p>
+      </div>
+
+      <div class="paper">
+        <h3>
+          <a href="{{ '/assets/pdf/Diya_Narayanan_MSc_Thesis.pdf' | relative_url }}">Causal Learning for OOD Generalisation in Spatio-Temporal Point Processes</a>
+        </h3>
+        <div class="meta">D. Narayanan · <em>M.Sc. thesis, BITS Pilani</em>, 2024</div>
+      </div>
+    </main>
+  </body>
+</html>
