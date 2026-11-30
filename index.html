@@ -1,9 +1,9 @@
 <!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1"> <title>Diya Narayanan</title> <meta name="description" content="Diya Narayanan — research on LLM evaluation, interpretability, and causal approaches to out-of-distribution generalisation."> <link rel="preconnect" href="https://fonts.googleapis.com"> <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&amp;display=swap" rel="stylesheet"> <style>
       :root {
-        --text: #2a2420;
-        --muted: #6b625b;
-        --link: #1c2b8f;
-        --bg: #f3eee4;
+        --text: #383838;
+        --muted: #6b6b6b;
+        --link: #22223b;
+        --bg: #fffcf5;
       }
       * {
         box-sizing: border-box;
@@ -17,13 +17,14 @@
           "SOFT" 100,
           "WONK" 0;
         font-size: 18px;
+        font-weight: 300;
         line-height: 1.65;
         -webkit-font-smoothing: antialiased;
       }
       main {
-        max-width: 760px;
+        max-width: 1000px;
         margin: 0 auto;
-        padding: 72px 20px 96px;
+        padding: 72px 32px 96px;
       }
       a {
         color: var(--link);
@@ -43,16 +44,17 @@
       }
       .intro {
         display: grid;
-        grid-template-columns: 1fr 200px;
-        gap: 40px;
-        align-items: start;
+        grid-template-columns: 1fr 300px;
+        gap: 64px;
+        align-items: center;
+      }
+      .intro p:last-child {
+        margin-bottom: 0;
       }
       .photo {
         display: block;
-        width: 200px;
-        height: 200px;
-        /* nudge down by the line's half-leading so the circle's top meets the top of the first line of text */
-        margin-top: 0.3em;
+        width: 300px;
+        height: 300px;
         border-radius: 50%;
         object-fit: cover;
       }
@@ -60,7 +62,7 @@
         margin: 0 0 1em;
       }
       .links {
-        margin: 1.6em 0 0;
+        margin: 1.8em 0 0;
         font-size: 0.95em;
       }
       .links a + a::before {
@@ -76,6 +78,7 @@
         font-weight: 400;
       }
       .paper {
+        max-width: 760px;
         margin: 0 0 1.6em;
       }
       .paper h3 {
@@ -96,7 +99,7 @@
         margin: 0;
         font-size: 0.92em;
       }
-      @media (max-width: 640px) {
+      @media (max-width: 820px) {
         body {
           font-size: 17px;
         }
@@ -112,9 +115,8 @@
         }
         .photo {
           order: -1;
-          width: 140px;
-          height: 140px;
-          margin-top: 0;
+          width: 160px;
+          height: 160px;
         }
       }
-    </style> </head> <body> <main> <h1>Diya Narayanan</h1> <section class="intro"> <div> <p>I'm interested in causal learning and in using interpretability as a tool for evaluation.</p> <p> I'm currently an ML Researcher at <a href="https://www.telusinternational.ai/" rel="external nofollow noopener" target="_blank">Telus Digital AI</a>, where I model human rater reliability with item response theory and build evaluation frameworks for LLM-based AI interviewers. </p> <p> Previously, I studied Mathematics &amp; EEE at <a href="https://www.bits-pilani.ac.in/" rel="external nofollow noopener" target="_blank">BITS Pilani</a>. I wrote my master's thesis with <a href="https://sebastian.vollmer.ms/author/sebastian-vollmer/" rel="external nofollow noopener" target="_blank">Prof. Sebastian Vollmer</a> in the <a href="https://www.dfki.de/en/web/research/research-departments/data-science-and-its-applications" rel="external nofollow noopener" target="_blank">DSA Lab</a> at the <a href="https://www.dfki.de/web" rel="external nofollow noopener" target="_blank">German Research Center for Artificial Intelligence (DFKI)</a>, studying OOD generalisation methods for causal learning in event prediction models. I also analysed reconfigurable intelligent surfaces (RIS) at the <a href="https://sites.google.com/view/spmlc/home" rel="external nofollow noopener" target="_blank">ML for Communications Group</a>, and worked on projects in forecasting post-processing and optimisation algorithms. </p> <p>In my free time I like to birdwatch, trek and update my Letterboxd.</p> <p class="links"> <a href="mailto:diya.narayanan22@gmail.com">Email</a> <a href="https://www.linkedin.com/in/diya-narayanan-1a0075213/" rel="external nofollow noopener" target="_blank">LinkedIn</a> <a href="https://github.com/diyaNarayanan2" rel="external nofollow noopener" target="_blank">GitHub</a> </p> </div> <img class="photo" src="/assets/img/prof_pic.jpg" alt="Photo of Diya Narayanan"> </section> <h2>Selected publications</h2> <div class="paper"> <h3>Auditing Sparse Autoencoders Using External Structured Labels</h3> <div class="meta">R. Tyagi*, D. Narayanan*, M. Gupta · <em>Preprint, available on request</em> · *equal contribution</div> <p> Grounds SAE features in clinical ICD-9 codes assigned by human coders, and finds that predicting a concept and describing it are separate properties of a direction — and that description is what the sparse decomposition supplies. </p> </div> <div class="paper"> <h3><a href="https://openreview.net/forum?id=QmrmObszBY" rel="external nofollow noopener" target="_blank">Agreement With Humans Is Not a Property of the Judge</a></h3> <div class="meta">D. Narayanan · <em>NeurIPS 2026 Workshop on JUDGe</em> · Junior Spotlight</div> <p> The same LLM judge correlates 0.43–0.61 with expert raters and 0.03–0.07 with crowdworkers on identical summaries, so an agreement figure means little without naming the panel it was computed against. </p> </div> <div class="paper"> <h3> <a href="/assets/pdf/Diya_Narayanan_MSc_Thesis.pdf">Causal Learning for OOD Generalisation in Spatio-Temporal Point Processes</a> </h3> <div class="meta"> D. Narayanan · <em>M.Sc. thesis, BITS Pilani &amp; DFKI</em>, 2024 · <a href="https://github.com/diyaNarayanan2/DG-for-causality-STPP" rel="external nofollow noopener" target="_blank">code</a> </div> <p> Brings causal learning into self-exciting (Hawkes) spatio-temporal point processes using domain generalisation methods (IRM, MMD, CACM) to identify causal indicators of county-level COVID-19 cases; IRM proved the most robust to distribution shift. </p> </div> </main> </body> </html>
+    </style> </head> <body> <main> <h1>Diya Narayanan</h1> <section class="intro"> <div> <p> I'm interested in causal learning and in using interpretability as a tool for evaluation. I'm currently an ML Researcher at <a href="https://www.telusinternational.ai/" rel="external nofollow noopener" target="_blank">Telus Digital AI</a>, where I model human rater reliability with item response theory and build evaluation frameworks for LLM-based AI interviewers. </p> <p> Previously, I studied Mathematics &amp; EEE at <a href="https://www.bits-pilani.ac.in/" rel="external nofollow noopener" target="_blank">BITS Pilani</a>. I wrote my master's thesis with <a href="https://sebastian.vollmer.ms/author/sebastian-vollmer/" rel="external nofollow noopener" target="_blank">Prof. Sebastian Vollmer</a> in the <a href="https://www.dfki.de/en/web/research/research-departments/data-science-and-its-applications" rel="external nofollow noopener" target="_blank">DSA Lab</a> at the <a href="https://www.dfki.de/web" rel="external nofollow noopener" target="_blank">German Research Center for Artificial Intelligence (DFKI)</a>, studying OOD generalisation methods for causal learning in event prediction models. I also analysed reconfigurable intelligent surfaces (RIS) at the <a href="https://sites.google.com/view/spmlc/home" rel="external nofollow noopener" target="_blank">ML for Communications Group</a>, and worked on projects in forecasting post-processing and optimisation algorithms. </p> <p>In my free time I like to birdwatch, trek and update my Letterboxd.</p> </div> <img class="photo" src="/assets/img/prof_pic.jpg" alt="Photo of Diya Narayanan"> </section> <p class="links"> <a href="mailto:diya.narayanan22@gmail.com">Email</a> <a href="https://www.linkedin.com/in/diya-narayanan-1a0075213/" rel="external nofollow noopener" target="_blank">LinkedIn</a> <a href="https://github.com/diyaNarayanan2" rel="external nofollow noopener" target="_blank">GitHub</a> </p> <h2>Selected publications</h2> <div class="paper"> <h3>Auditing Sparse Autoencoders Using External Structured Labels</h3> <div class="meta">R. Tyagi*, D. Narayanan*, M. Gupta · <em>Preprint, available on request</em> · *equal contribution</div> <p> Grounds SAE features in clinical ICD-9 codes assigned by human coders, and finds that predicting a concept and describing it are separate properties of a direction — and that description is what the sparse decomposition supplies. </p> </div> <div class="paper"> <h3><a href="https://openreview.net/forum?id=QmrmObszBY" rel="external nofollow noopener" target="_blank">Agreement With Humans Is Not a Property of the Judge</a></h3> <div class="meta">D. Narayanan · <em>NeurIPS 2026 Workshop on JUDGe</em> · Junior Spotlight</div> <p> The same LLM judge correlates 0.43–0.61 with expert raters and 0.03–0.07 with crowdworkers on identical summaries, so an agreement figure means little without naming the panel it was computed against. </p> </div> <div class="paper"> <h3> <a href="/assets/pdf/Diya_Narayanan_MSc_Thesis.pdf">Causal Learning for OOD Generalisation in Spatio-Temporal Point Processes</a> </h3> <div class="meta"> D. Narayanan · <em>M.Sc. thesis, BITS Pilani &amp; DFKI</em>, 2024 · <a href="https://github.com/diyaNarayanan2/DG-for-causality-STPP" rel="external nofollow noopener" target="_blank">code</a> </div> <p> Brings causal learning into self-exciting (Hawkes) spatio-temporal point processes using domain generalisation methods (IRM, MMD, CACM) to identify causal indicators of county-level COVID-19 cases; IRM proved the most robust to distribution shift. </p> </div> </main> </body> </html>
