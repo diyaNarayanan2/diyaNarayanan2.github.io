@@ -17,16 +17,15 @@ sitemap: true
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..600,0..100,0..1;1,9..144,300..600,0..100,0..1&display=swap"
       rel="stylesheet"
     />
     <style>
       :root {
         --text: #2a2420;
         --muted: #6b625b;
-        --link: #a82c1b;
-        --rule: #e8e2dc;
-        --bg: #ffffff;
+        --link: #1c2b8f;
+        --bg: #f3eee4;
       }
       * {
         box-sizing: border-box;
@@ -35,13 +34,16 @@ sitemap: true
         margin: 0;
         background: var(--bg);
         color: var(--text);
-        font-family: Newsreader, "EB Garamond", Garamond, "Times New Roman", serif;
-        font-size: 19px;
-        line-height: 1.6;
+        font-family: Fraunces, Georgia, "Times New Roman", serif;
+        font-variation-settings:
+          "SOFT" 100,
+          "WONK" 0;
+        font-size: 18px;
+        line-height: 1.65;
         -webkit-font-smoothing: antialiased;
       }
       main {
-        max-width: 640px;
+        max-width: 760px;
         margin: 0 auto;
         padding: 72px 20px 96px;
       }
@@ -54,24 +56,25 @@ sitemap: true
       a:hover {
         text-decoration-thickness: 2px;
       }
-      header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 24px;
-        margin-bottom: 36px;
-      }
       h1 {
-        margin: 0;
-        font-size: 2.6em;
-        font-weight: 300;
+        margin: 0 0 32px;
+        font-size: 2.7em;
+        font-weight: 400;
         line-height: 1.08;
         letter-spacing: -0.01em;
       }
+      .intro {
+        display: grid;
+        grid-template-columns: 1fr 200px;
+        gap: 40px;
+        align-items: start;
+      }
       .photo {
-        flex: none;
-        width: 128px;
-        height: 128px;
+        display: block;
+        width: 200px;
+        height: 200px;
+        /* nudge down by the line's half-leading so the circle's top meets the top of the first line of text */
+        margin-top: 0.3em;
         border-radius: 50%;
         object-fit: cover;
       }
@@ -115,30 +118,35 @@ sitemap: true
         margin: 0;
         font-size: 0.92em;
       }
-      @media (max-width: 520px) {
+      @media (max-width: 640px) {
         body {
-          font-size: 18px;
+          font-size: 17px;
         }
         main {
           padding-top: 48px;
         }
         h1 {
-          font-size: 2.1em;
+          font-size: 2.2em;
+        }
+        .intro {
+          grid-template-columns: 1fr;
+          gap: 24px;
         }
         .photo {
-          width: 96px;
-          height: 96px;
+          order: -1;
+          width: 140px;
+          height: 140px;
+          margin-top: 0;
         }
       }
     </style>
   </head>
   <body>
     <main>
-      <header>
-        <h1>Diya Narayanan</h1>
-        <img class="photo" src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Photo of Diya Narayanan" />
-      </header>
+      <h1>Diya Narayanan</h1>
 
+      <section class="intro">
+        <div>
       <p>I'm interested in causal learning and in using interpretability as a tool for evaluation.</p>
 
       <p>
@@ -156,12 +164,17 @@ sitemap: true
         optimisation algorithms.
       </p>
 
+      <p>In my free time I like to birdwatch, trek and update my Letterboxd.</p>
+
       <p class="links">
         <a href="mailto:diya.narayanan22@gmail.com">Email</a>
         <a href="https://www.linkedin.com/in/diya-narayanan-1a0075213/">LinkedIn</a>
         <a href="https://github.com/diyaNarayanan2">GitHub</a>
         <!-- TODO: add Google Scholar: <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a> -->
       </p>
+        </div>
+        <img class="photo" src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Photo of Diya Narayanan" />
+      </section>
 
       <h2>Selected publications</h2>
 
