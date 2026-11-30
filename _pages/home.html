@@ -22,10 +22,10 @@ sitemap: true
     />
     <style>
       :root {
-        --text: #2a2420;
-        --muted: #6b625b;
-        --link: #1c2b8f;
-        --bg: #f3eee4;
+        --text: #383838;
+        --muted: #6b6b6b;
+        --link: #22223b;
+        --bg: #fffcf5;
       }
       * {
         box-sizing: border-box;
@@ -39,13 +39,14 @@ sitemap: true
           "SOFT" 100,
           "WONK" 0;
         font-size: 18px;
+        font-weight: 300;
         line-height: 1.65;
         -webkit-font-smoothing: antialiased;
       }
       main {
-        max-width: 760px;
+        max-width: 1000px;
         margin: 0 auto;
-        padding: 72px 20px 96px;
+        padding: 72px 32px 96px;
       }
       a {
         color: var(--link);
@@ -65,16 +66,17 @@ sitemap: true
       }
       .intro {
         display: grid;
-        grid-template-columns: 1fr 200px;
-        gap: 40px;
-        align-items: start;
+        grid-template-columns: 1fr 300px;
+        gap: 64px;
+        align-items: center;
+      }
+      .intro p:last-child {
+        margin-bottom: 0;
       }
       .photo {
         display: block;
-        width: 200px;
-        height: 200px;
-        /* nudge down by the line's half-leading so the circle's top meets the top of the first line of text */
-        margin-top: 0.3em;
+        width: 300px;
+        height: 300px;
         border-radius: 50%;
         object-fit: cover;
       }
@@ -82,7 +84,7 @@ sitemap: true
         margin: 0 0 1em;
       }
       .links {
-        margin: 1.6em 0 0;
+        margin: 1.8em 0 0;
         font-size: 0.95em;
       }
       .links a + a::before {
@@ -98,6 +100,7 @@ sitemap: true
         font-weight: 400;
       }
       .paper {
+        max-width: 760px;
         margin: 0 0 1.6em;
       }
       .paper h3 {
@@ -118,7 +121,7 @@ sitemap: true
         margin: 0;
         font-size: 0.92em;
       }
-      @media (max-width: 640px) {
+      @media (max-width: 820px) {
         body {
           font-size: 17px;
         }
@@ -134,9 +137,8 @@ sitemap: true
         }
         .photo {
           order: -1;
-          width: 140px;
-          height: 140px;
-          margin-top: 0;
+          width: 160px;
+          height: 160px;
         }
       }
     </style>
@@ -147,24 +149,26 @@ sitemap: true
 
       <section class="intro">
         <div>
-      <p>I'm interested in causal learning and in using interpretability as a tool for evaluation.</p>
+          <p>
+            I'm interested in causal learning and in using interpretability as a tool for evaluation. I'm currently an ML Researcher at
+            <a href="https://www.telusinternational.ai/">Telus Digital AI</a>, where I model human rater reliability with item response theory and build
+            evaluation frameworks for LLM-based AI interviewers.
+          </p>
 
-      <p>
-        I'm currently an ML Researcher at <a href="https://www.telusinternational.ai/">Telus Digital AI</a>, where I model human rater reliability with item
-        response theory and build evaluation frameworks for LLM-based AI interviewers.
-      </p>
+          <p>
+            Previously, I studied Mathematics &amp; EEE at <a href="https://www.bits-pilani.ac.in/">BITS Pilani</a>. I wrote my master's thesis with
+            <a href="https://sebastian.vollmer.ms/author/sebastian-vollmer/">Prof. Sebastian Vollmer</a> in the
+            <a href="https://www.dfki.de/en/web/research/research-departments/data-science-and-its-applications">DSA Lab</a> at the
+            <a href="https://www.dfki.de/web">German Research Center for Artificial Intelligence (DFKI)</a>, studying OOD generalisation methods for causal
+            learning in event prediction models. I also analysed reconfigurable intelligent surfaces (RIS) at the
+            <a href="https://sites.google.com/view/spmlc/home">ML for Communications Group</a>, and worked on projects in forecasting post-processing and
+            optimisation algorithms.
+          </p>
 
-      <p>
-        Previously, I studied Mathematics &amp; EEE at <a href="https://www.bits-pilani.ac.in/">BITS Pilani</a>. I wrote my master's thesis with
-        <a href="https://sebastian.vollmer.ms/author/sebastian-vollmer/">Prof. Sebastian Vollmer</a> in the
-        <a href="https://www.dfki.de/en/web/research/research-departments/data-science-and-its-applications">DSA Lab</a> at the
-        <a href="https://www.dfki.de/web">German Research Center for Artificial Intelligence (DFKI)</a>, studying OOD generalisation methods for causal
-        learning in event prediction models. I also analysed reconfigurable intelligent surfaces (RIS) at the
-        <a href="https://sites.google.com/view/spmlc/home">ML for Communications Group</a>, and worked on projects in forecasting post-processing and
-        optimisation algorithms.
-      </p>
-
-      <p>In my free time I like to birdwatch, trek and update my Letterboxd.</p>
+          <p>In my free time I like to birdwatch, trek and update my Letterboxd.</p>
+        </div>
+        <img class="photo" src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Photo of Diya Narayanan" />
+      </section>
 
       <p class="links">
         <a href="mailto:diya.narayanan22@gmail.com">Email</a>
@@ -172,9 +176,6 @@ sitemap: true
         <a href="https://github.com/diyaNarayanan2">GitHub</a>
         <!-- TODO: add Google Scholar: <a href="https://scholar.google.com/citations?user=YOUR_ID">Google Scholar</a> -->
       </p>
-        </div>
-        <img class="photo" src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Photo of Diya Narayanan" />
-      </section>
 
       <h2>Selected publications</h2>
 
